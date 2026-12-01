@@ -594,6 +594,7 @@ main:focus { outline: none; }
 }
 
 .feature-text p { max-width: 36em; }
+.feature-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 
 @media (max-width: 1000px) and (min-width: 761px), (max-width: 620px) {
   .feature { grid-template-columns: 1fr; }
