@@ -3,7 +3,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-222222?logo=githubpages&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-4.1.1-blue)
 
 Portfolio personal de ciberseguridad: SOC, DFIR, Wazuh SIEM, hardening y automatización.
 
@@ -60,7 +60,7 @@ python tools/make_og_cover.py
 
 1. Guarda la portada en `assets/images/optimized/<nombre>.jpg` (1200×675) y ejecuta `python tools/optimize_images.py`.
 2. Copia un `<li class="entry">` de la lista `archive` en `index.html` y usa una de estas categorías en `data-category`: `forense`, `blue`, `ofensiva`, `auto` o `web`.
-3. Actualiza el número del botón de filtro correspondiente y el de **Todo**.
+3. Los números de los filtros se calculan solos. Los del HTML solo se ven sin JavaScript.
 
 Para destacarlo, copia también un `<li class="feature">` en la lista `featured`.
 
