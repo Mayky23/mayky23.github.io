@@ -1,5 +1,10 @@
 # Portfolio · Miguel Ángel Roldán de Haro
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-222222?logo=githubpages&logoColor=white)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
 Portfolio personal de ciberseguridad: SOC, DFIR, Wazuh SIEM, hardening y automatización.
 
 🌐 **https://mayky23.github.io**
@@ -62,3 +67,9 @@ Para destacarlo, copia también un `<li class="feature">` en la lista `featured`
 ## EmailJS
 
 La clave pública, el Service ID y el Template ID están en `assets/js/script.js`. Son públicos por diseño; restringe los dominios permitidos a `mayky23.github.io` desde el panel de EmailJS. La plantilla usa las variables `from_name`, `reply_to`, `message` y `to_name`.
+
+---
+
+## Licencia
+
+Distribuido bajo licencia [MIT](LICENSE). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
