@@ -58,13 +58,20 @@ const initFilters = () => {
   if (!group || !entries.length) return;
 
   const buttons = Array.from(group.querySelectorAll('button[data-filter]'));
+  const matches = (entry, value) => value === 'all' || entry.dataset.category === value;
+
+  // El HTML trae los totales para quien navega sin JavaScript; aquí se recalculan solos.
+  buttons.forEach((button) => {
+    const count = button.querySelector('.count');
+    if (count) count.textContent = entries.filter((entry) => matches(entry, button.dataset.filter)).length;
+  });
 
   const apply = (button) => {
     const value = button.dataset.filter;
     let shown = 0;
 
     entries.forEach((entry) => {
-      const match = value === 'all' || entry.dataset.category === value;
+      const match = matches(entry, value);
       entry.hidden = !match;
       if (match) shown += 1;
     });
